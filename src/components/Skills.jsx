@@ -125,7 +125,7 @@ const Skills = () => {
           </h2>
  
           <p className="text-sm text-black/60 font-normal">
-            Quality engineering, CI/CD pipelines, and practical AI/LLM evaluation expertise[cite: 2].
+            Quality engineering, CI/CD pipelines, and practical AI/LLM evaluation expertise.
           </p>
         </motion.div>
  

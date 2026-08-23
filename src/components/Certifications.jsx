@@ -6,14 +6,14 @@ const certificationsData = [
     title: "Prompt Engineering Interactive Tutorial",
     issuer: "Anthropic",
     status: "Completed",
-    description: "Mastered system prompts, few-shot prompting, chain-of-thought reasoning, and structured output[cite: 2].",
+    description: "Mastered system prompts, few-shot prompting, chain-of-thought reasoning, and structured output.",
     tag: "AI & LLM"
   },
   {
     title: "Claude Code in Action",
     issuer: "Anthropic",
     status: "Completed",
-    description: "Learned agentic LLM tooling and advanced developer workflows[cite: 2].",
+    description: "Learned agentic LLM tooling and advanced developer workflows.",
     tag: "Agentic AI"
   }
 ];
